@@ -1,36 +1,106 @@
 <!DOCTYPE html>
 <html>
-<head><!-- Google tag (gtag.js) -->
+<head>
+<!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-FCJD50246F"></script>
 <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-FCJD50246F');
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-FCJD50246F');
 </script>
-  <title>Components.ca</title>
-  <style>
-    body{
-      background:#000;
-      color:#fff;
-      font-family:Arial,sans-serif;
-      text-align:center;
-      padding-top:120px;
-    }
-    h1{
-      font-size:64px;
-      margin-bottom:20px;
-    }
-    p{
-      font-size:28px;
-      color:#ffd400;
-    }
-  </style>
+
+<title>Components.ca</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{margin:0;background:#050505;color:white;font-family:Arial,sans-serif}
+header{display:flex;justify-content:space-between;align-items:center;padding:24px 6%;border-bottom:1px solid #222}
+.logo{font-size:30px;font-weight:bold;letter-spacing:2px}
+.logo span,.orange{color:#ff5a00}
+nav a{color:white;text-decoration:none;margin-left:24px;font-size:14px}
+.hero{padding:70px 6% 40px;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+h1{font-size:72px;line-height:0.95;margin:0 0 20px}
+p{color:#ccc;font-size:18px}
+.search{display:flex;margin:30px 0;max-width:650px}
+.search input{flex:1;padding:18px;background:#111;border:1px solid #333;color:white;font-size:16px}
+.search button,.btn{background:#ff5a00;color:white;border:0;padding:18px 28px;font-weight:bold;text-decoration:none}
+.materials{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.card{border:1px solid #333;background:#0d0d0d;padding:18px;min-height:100px}
+.card b{color:#ff5a00}
+.table{padding:30px 6%}
+.grid{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}
+.tile{border:1px solid #333;background:#090909;padding:16px;min-height:90px}
+.tile strong{color:#ff5a00;font-size:26px}
+.cta{margin:30px 6%;padding:35px;border:1px solid #333;background:#0d0d0d}
+footer{padding:30px 6%;border-top:1px solid #222;color:#999}
+@media(max-width:800px){.hero{grid-template-columns:1fr}h1{font-size:48px}.grid{grid-template-columns:repeat(2,1fr)}.materials{grid-template-columns:1fr}nav{display:none}}
+</style>
 </head>
 
 <body>
-  <h1>Components.ca</h1>
-  <p>Find Any Component.</p>
+
+<header>
+  <div class="logo"><span>C</span> COMPONENTS.CA</div>
+  <nav>
+    <a href="#">Categories</a>
+    <a href="#">Suppliers</a>
+    <a href="mailto:info@components.ca">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div>
+    <h1>FIND ANY <span class="orange">COMPONENT.</span></h1>
+    <p>Canada's industrial component marketplace.</p>
+    <p>Source it. Quote it. Ship it.</p>
+
+    <div class="search">
+      <input placeholder="Search by part, material, drawing, or keyword">
+      <button>SEARCH</button>
+    </div>
+
+    <a class="btn" href="mailto:info@components.ca">Contact Us</a>
+  </div>
+
+  <div class="materials">
+    <div class="card"><b>STAINLESS STEEL 303</b><br>Corrosion resistant<br>Excellent machinability</div>
+    <div class="card"><b>STEEL 1018</b><br>High strength<br>Cost effective</div>
+    <div class="card"><b>ALUMINUM 6061</b><br>Lightweight<br>Versatile & durable</div>
+    <div class="card"><b>BRASS 360</b><br>Excellent machinability<br>Precision parts</div>
+    <div class="card"><b>COPPER C110</b><br>High conductivity<br>Thermal performance</div>
+    <div class="card"><b>PLASTICS</b><br>Delrin • PVC<br>Acrylic • Polycarbonate</div>
+  </div>
+</section>
+
+<section class="table">
+  <h2>THE PERIODIC TABLE OF <span class="orange">PARTS & PRECISION</span></h2>
+  <div class="grid">
+    <div class="tile"><strong>A</strong><br>Actuators</div>
+    <div class="tile"><strong>B</strong><br>Bearing Blocks</div>
+    <div class="tile"><strong>C</strong><br>Components</div>
+    <div class="tile"><strong>E</strong><br>Electrodes</div>
+    <div class="tile"><strong>F</strong><br>Fasteners</div>
+    <div class="tile"><strong>G</strong><br>Gaskets</div>
+    <div class="tile"><strong>H</strong><br>Heat Sinks</div>
+    <div class="tile"><strong>I</strong><br>Inserts</div>
+    <div class="tile"><strong>M</strong><br>Machine Shop</div>
+    <div class="tile"><strong>O</strong><br>O-Rings</div>
+    <div class="tile"><strong>V</strong><br>Valves</div>
+    <div class="tile"><strong>#</strong><br>Custom Parts</div>
+  </div>
+</section>
+
+<section class="cta">
+  <h2>Coming Soon</h2>
+  <p>Upload drawings, source parts, compare suppliers, and request AI-assisted quotes.</p>
+  <p><b>Email:</b> info@components.ca</p>
+  <a class="btn" href="mailto:info@components.ca">Email Components.ca</a>
+</section>
+
+<footer>
+  Components Systems Inc. © 2026 — Components.ca
+</footer>
+
 </body>
-</html> 
+</html>
